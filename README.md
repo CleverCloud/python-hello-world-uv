@@ -34,11 +34,9 @@ The application will be available at `http://localhost:9000`
 
 ### Environment Configuration
 
-For `uv` projects on Clever Cloud, you must configure the following:
+For `uv` projects on Clever Cloud, the application must listens on port `9000` with `0.0.0.0` as host.
 
-1. **Port**: The application must listen on port **9000**
-
-2. **Run Command**: Set the environment variable:
+- **Run Command**: Set the environment variable:
 ```
 CC_RUN_COMMAND="uv run main.py"
 ```
